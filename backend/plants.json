@@ -1,4 +1,3 @@
-
 {
   "monstera": {
     "display_name": "Monstera",
@@ -15,7 +14,6 @@
     "sunlight": "Bright, indirect sunlight.",
     "uses": "Popular as an indoor decorative plant."
   },
-
   "snake_plant": {
     "display_name": "Snake Plant",
     "scientific_name": "Dracaena trifasciata",
@@ -31,7 +29,6 @@
     "sunlight": "Indirect sunlight; tolerates low light.",
     "uses": "Used for indoor decoration."
   },
-
   "money_plant": {
     "display_name": "Money Plant",
     "scientific_name": "Epipremnum aureum",
@@ -47,7 +44,6 @@
     "sunlight": "Bright, indirect sunlight.",
     "uses": "Indoor decoration and hanging baskets."
   },
-
   "peace_lily": {
     "display_name": "Peace Lily",
     "scientific_name": "Spathiphyllum wallisii",
@@ -63,7 +59,6 @@
     "sunlight": "Low to medium indirect sunlight.",
     "uses": "Indoor ornamental decoration."
   },
-
   "tulsi": {
     "display_name": "Tulsi",
     "scientific_name": "Ocimum tenuiflorum",
@@ -79,7 +74,6 @@
     "sunlight": "At least 4–6 hours of sunlight.",
     "uses": "Traditionally used in herbal preparations and household practices."
   },
-
   "aloe_vera": {
     "display_name": "Aloe Vera",
     "scientific_name": "Aloe vera",
@@ -95,7 +89,6 @@
     "sunlight": "Bright sunlight or bright indirect light.",
     "uses": "Ornamental cultivation and topical gel products."
   },
-
   "neem": {
     "display_name": "Neem",
     "scientific_name": "Azadirachta indica",
@@ -111,7 +104,6 @@
     "sunlight": "Full sunlight.",
     "uses": "Traditionally used in household, agricultural and personal-care products."
   },
-
   "mint": {
     "display_name": "Mint",
     "scientific_name": "Mentha spicata",
@@ -127,7 +119,6 @@
     "sunlight": "Partial sunlight to full sunlight.",
     "uses": "Used in chutneys, drinks, food and herbal preparations."
   },
-
   "rose": {
     "display_name": "Rose",
     "scientific_name": "Rosa",
@@ -143,7 +134,6 @@
     "sunlight": "Around 6 hours of direct sunlight.",
     "uses": "Gardening, decoration, perfumes and floral arrangements."
   },
-
   "hibiscus": {
     "display_name": "Hibiscus",
     "scientific_name": "Hibiscus rosa-sinensis",
@@ -159,7 +149,6 @@
     "sunlight": "Full sunlight to partial sunlight.",
     "uses": "Ornamental gardening and traditional floral uses."
   },
-
   "sunflower": {
     "display_name": "Sunflower",
     "scientific_name": "Helianthus annuus",
@@ -175,7 +164,6 @@
     "sunlight": "Full sunlight.",
     "uses": "Ornamental gardening, edible seeds and sunflower oil."
   },
-
   "marigold": {
     "display_name": "Marigold",
     "scientific_name": "Tagetes",
@@ -191,7 +179,6 @@
     "sunlight": "Full sunlight.",
     "uses": "Garlands, decorations and ornamental gardening."
   },
-
   "mango": {
     "display_name": "Mango",
     "scientific_name": "Mangifera indica",
@@ -207,7 +194,6 @@
     "sunlight": "Full sunlight.",
     "uses": "Fresh fruit, juices, pickles and desserts."
   },
-
   "guava": {
     "display_name": "Guava",
     "scientific_name": "Psidium guajava",
@@ -223,7 +209,6 @@
     "sunlight": "Full sunlight.",
     "uses": "Fresh fruit, juices, jams and jellies."
   },
-
   "banyan": {
     "display_name": "Banyan",
     "scientific_name": "Ficus benghalensis",
@@ -238,5 +223,155 @@
     "watering": "Water regularly while young; mature trees tolerate some dry periods.",
     "sunlight": "Full sunlight.",
     "uses": "Shade, biodiversity support and traditional cultural significance."
+  },
+  "aparajita": {
+    "display_name": "Aparajita (Butterfly Pea)",
+    "scientific_name": "Clitoria ternatea",
+    "description": "A climbing vine with bright blue flowers.",
+    "plant_type": "Flowering climber",
+    "facts": [
+      "It belongs to the pea family.",
+      "Its flowers can turn purple when lemon juice is added to the tea.",
+      "It grows as a climber."
+    ],
+    "care": "Give it a support to climb and well-draining soil.",
+    "watering": "Water when the top soil feels dry.",
+    "sunlight": "Full sunlight.",
+    "uses": "Ornamental climber and herbal tea."
+  },
+  "bougainvillea": {
+    "display_name": "Bougainvillea",
+    "scientific_name": "Bougainvillea",
+    "description": "A hardy climber known for its colourful papery bracts.",
+    "plant_type": "Flowering climber",
+    "facts": [
+      "Its colourful parts are bracts, not petals.",
+      "Its true flowers are small.",
+      "It is native to South America."
+    ],
+    "care": "Prune after flowering and use well-draining soil.",
+    "watering": "Water deeply after the soil dries.",
+    "sunlight": "Full sunlight.",
+    "uses": "Garden walls, fences and decoration."
+  },
+  "champa": {
+    "display_name": "Champa (Frangipani)",
+    "scientific_name": "Plumeria",
+    "description": "A small tree with fragrant flowers and thick branches.",
+    "plant_type": "Flowering tree",
+    "facts": [
+      "It is also called Frangipani.",
+      "Its branches contain milky sap.",
+      "Many of its flowers are most fragrant at night."
+    ],
+    "care": "Use well-draining soil and avoid waterlogging.",
+    "watering": "Water when the soil has dried.",
+    "sunlight": "Full sunlight.",
+    "uses": "Gardens and floral decoration."
+  },
+  "raat_ki_rani": {
+    "display_name": "Raat Ki Rani",
+    "scientific_name": "Cestrum nocturnum",
+    "description": "A shrub whose small flowers smell strongly at night.",
+    "plant_type": "Flowering shrub",
+    "facts": [
+      "It is also called Night-blooming Jasmine, though it is not a true jasmine.",
+      "Its flowers open at night.",
+      "It belongs to the nightshade family."
+    ],
+    "care": "Prune regularly to keep it bushy.",
+    "watering": "Water when the top soil feels dry.",
+    "sunlight": "Full to partial sunlight.",
+    "uses": "Ornamental and fragrant garden shrub."
+  },
+  "kadamba": {
+    "display_name": "Kadamba",
+    "scientific_name": "Neolamarckia cadamba",
+    "description": "A fast-growing tree with round, fragrant flower heads.",
+    "plant_type": "Large tree",
+    "facts": [
+      "Its flower heads are ball-shaped.",
+      "It grows quickly.",
+      "It has cultural importance in India."
+    ],
+    "care": "Give it plenty of space to grow.",
+    "watering": "Water regularly while young.",
+    "sunlight": "Full sunlight.",
+    "uses": "Shade and landscaping."
+  },
+  "amla": {
+    "display_name": "Amla (Indian Gooseberry)",
+    "scientific_name": "Phyllanthus emblica",
+    "description": "A small tree with round, sour green fruits.",
+    "plant_type": "Fruit tree",
+    "facts": [
+      "It is also called Indian Gooseberry.",
+      "Its leaflets look like tiny feathers.",
+      "Its fruit is used in pickles."
+    ],
+    "care": "Use well-draining soil and prune lightly.",
+    "watering": "Water regularly while young.",
+    "sunlight": "Full sunlight.",
+    "uses": "Fruit, pickles and preserves."
+  },
+  "pomegranate": {
+    "display_name": "Pomegranate (Anar)",
+    "scientific_name": "Punica granatum",
+    "description": "A shrub or small tree with red fruits full of juicy seeds.",
+    "plant_type": "Fruit shrub",
+    "facts": [
+      "Its seed coverings are called arils.",
+      "Its flowers are usually bright orange-red.",
+      "It tolerates dry climates."
+    ],
+    "care": "Prune yearly and use well-draining soil.",
+    "watering": "Water regularly, without waterlogging.",
+    "sunlight": "Full sunlight.",
+    "uses": "Fruit and juice."
+  },
+  "lemon": {
+    "display_name": "Lemon (Nimbu)",
+    "scientific_name": "Citrus limon",
+    "description": "A small citrus tree with fragrant leaves and sour fruits.",
+    "plant_type": "Fruit tree",
+    "facts": [
+      "Its flowers are fragrant.",
+      "Many varieties have thorns.",
+      "Its leaves smell citrusy when crushed."
+    ],
+    "care": "Feed regularly and use well-draining soil.",
+    "watering": "Water when the top soil dries.",
+    "sunlight": "Full sunlight.",
+    "uses": "Food and drinks."
+  },
+  "ber": {
+    "display_name": "Ber (Indian Jujube)",
+    "scientific_name": "Ziziphus mauritiana",
+    "description": "A hardy, thorny tree with small sweet-sour fruits.",
+    "plant_type": "Fruit tree",
+    "facts": [
+      "It tolerates dry conditions.",
+      "It is also called Indian Jujube.",
+      "Its branches often have thorns."
+    ],
+    "care": "Prune after fruiting.",
+    "watering": "Water occasionally once established.",
+    "sunlight": "Full sunlight.",
+    "uses": "Fresh and dried fruit."
+  },
+  "ashoka": {
+    "display_name": "Ashoka",
+    "scientific_name": "Saraca asoca",
+    "description": "A small evergreen tree with clusters of orange-red flowers.",
+    "plant_type": "Evergreen tree",
+    "facts": [
+      "Its young leaves hang downwards.",
+      "Its flowers turn from orange to red.",
+      "It differs from the tall, narrow False Ashoka."
+    ],
+    "care": "Use rich, well-draining soil.",
+    "watering": "Keep the soil moderately moist.",
+    "sunlight": "Partial to full sunlight.",
+    "uses": "Gardens and shade."
   }
 }
