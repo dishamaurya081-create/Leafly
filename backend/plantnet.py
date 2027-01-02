@@ -56,6 +56,14 @@ NAMES = {
     "Citrus × aurantiifolia": "lemon",
     "Ziziphus mauritiana": "ber",
     "Saraca asoca": "ashoka",
+    "Jasminum sambac": "mogra",
+    "Ficus religiosa": "peepal",
+    "Dypsis lutescens": "areca",
+    "Chrysalidocarpus lutescens": "areca",
+    "Codiaeum": "croton",
+    "Coleus scutellarioides": "coleus",
+    "Plectranthus scutellarioides": "coleus",
+    "Solenostemon scutellarioides": "coleus",
 }
 
 NOT_SURE = "I'm not sure about this one. Try a clear photo of a real plant from our list."

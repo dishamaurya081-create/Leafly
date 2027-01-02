@@ -373,5 +373,80 @@
     "watering": "Keep the soil moderately moist.",
     "sunlight": "Partial to full sunlight.",
     "uses": "Gardens and shade."
+  },
+  "mogra": {
+    "display_name": "Mogra (Arabian Jasmine)",
+    "scientific_name": "Jasminum sambac",
+    "description": "A shrub with small, sweet-smelling white flowers.",
+    "plant_type": "Flowering shrub",
+    "facts": [
+      "It is also called Arabian Jasmine.",
+      "Its flowers usually open in the evening.",
+      "It is popular in garlands."
+    ],
+    "care": "Prune after flowering and use well-draining soil.",
+    "watering": "Water when the top soil feels dry.",
+    "sunlight": "Full to partial sunlight.",
+    "uses": "Garlands, perfumes and gardens."
+  },
+  "peepal": {
+    "display_name": "Peepal",
+    "scientific_name": "Ficus religiosa",
+    "description": "A large, long-living tree with heart-shaped leaves.",
+    "plant_type": "Large tree",
+    "facts": [
+      "Its leaves end in a long, thin tip.",
+      "It is also called the Sacred Fig.",
+      "It belongs to the fig family."
+    ],
+    "care": "Plant it far from walls and buildings.",
+    "watering": "Water regularly while young.",
+    "sunlight": "Full sunlight.",
+    "uses": "Shade and cultural significance."
+  },
+  "areca": {
+    "display_name": "Areca Palm",
+    "scientific_name": "Dypsis lutescens",
+    "description": "A palm with slender stems and feathery green leaves.",
+    "plant_type": "Ornamental palm",
+    "facts": [
+      "It is also called Butterfly Palm.",
+      "It grows in clumps.",
+      "It is native to Madagascar."
+    ],
+    "care": "Use well-draining soil and avoid overwatering.",
+    "watering": "Water when the top soil feels dry.",
+    "sunlight": "Bright, indirect sunlight.",
+    "uses": "Indoor and garden decoration."
+  },
+  "croton": {
+    "display_name": "Croton",
+    "scientific_name": "Codiaeum variegatum",
+    "description": "A shrub grown for its bright, multicoloured leaves.",
+    "plant_type": "Ornamental shrub",
+    "facts": [
+      "Its leaf colours are brighter in good light.",
+      "Its leaves come in many shapes.",
+      "It belongs to the spurge family."
+    ],
+    "care": "Keep it warm and use well-draining soil.",
+    "watering": "Keep the soil slightly moist.",
+    "sunlight": "Bright light.",
+    "uses": "Ornamental gardening."
+  },
+  "coleus": {
+    "display_name": "Coleus",
+    "scientific_name": "Coleus scutellarioides",
+    "description": "A leafy plant with colourful patterned foliage.",
+    "plant_type": "Foliage plant",
+    "facts": [
+      "It belongs to the mint family.",
+      "It grows easily from cuttings.",
+      "Its leaf patterns vary widely."
+    ],
+    "care": "Pinch the tips to keep it bushy.",
+    "watering": "Keep the soil moist but not waterlogged.",
+    "sunlight": "Partial sunlight.",
+    "uses": "Pots and borders."
   }
 }
